@@ -1,4 +1,4 @@
-package com.delivery.mscourierservice;
+package com.example.mscourierservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
