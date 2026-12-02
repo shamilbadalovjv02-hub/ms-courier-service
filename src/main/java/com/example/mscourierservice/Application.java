@@ -1,4 +1,4 @@
-package com.delivery.mscourierservice;
+package com.example.mscourierservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
